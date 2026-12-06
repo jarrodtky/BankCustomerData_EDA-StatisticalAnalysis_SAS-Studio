@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-06T16:00:56.212493Z",
+  "_captured_run_id": "r_97ffa7c94eeb4c13ae3c65e53d79fd07",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set ASINCW20.ASINDT20 has 80 observations and 15 variables.",
+    "NOTE: PROC GLM data=ASINCW20.ASINDT20",
+    "NOTE: PROC GLM ODS Graphics generated.",
+    "NOTE: PROC GLM statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

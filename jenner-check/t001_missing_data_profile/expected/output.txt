@@ -1,0 +1,139 @@
+                                                   The Jenner System                16:00 Sunday, December 6, 2026     1
+
+                                                 The CONTENTS Procedure
+
+                          Data Set Name        ASINCW20.ASINDT20      Observations          80
+                          Member Type          DATA                   Variables             15
+                          Engine               PARQUET                Indexes               0
+                          Created              12/06/2026 16:00:38    Deleted Observations  0
+                          Last Modified        12/06/2026 16:00:38    Compressed            NO
+                          Protection                                  Sorted                NO
+                          Data Set Type
+                          Label
+                          Encoding             utf-8  Unicode (UTF-8)
+
+
+                                           Engine/Host Dependent Information
+
+                                        Filename           ././asindt20.parquet
+                                        Release Created    1.5.135
+                                        Host Created       LINUX
+                                        Inode Number       14867334
+                                        Access Permission  rw-r--r--
+                                        File Size (bytes)  12924
+
+
+                                      Alphabetic List of Variables and Attributes
+
+                                           #    Variable          Type    Len
+
+                                           6    CHILDRENCOUNT     Num       8
+                                           2    CREDITSTATUS      Char      1
+                                           9    EDUCATIONLEVEL    Char     29
+                                          13    EMAIL             Num       8
+                                          15    FAMSIZE           Num       8
+                                           3    GENDER            Char      1
+                                          11    HOUSINGTYPE       Char     19
+                                           1    ID                Num       8
+                                           7    INCOMETOTAL       Num       8
+                                           8    INCOMETYPE        Char     20
+                                          10    MARITALSTATUS     Char     20
+                                          12    MOBILE            Num       8
+                                          14    OCCUPATION        Char     21
+                                           4    OWNCAR            Char      1
+                                           5    OWNPROPERTY       Char      1
+
+                                 Listing of Present and Missing Data for Each Variable                                 2
+                                                                                    16:00 Sunday, December 6, 2026
+
+                                                   The FREQ Procedure
+
+                                                                  Cumulative    Cumulative
+                              ID         Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              Present          80      100.00            80       100.00
+
+                                                                    Cumulative    Cumulative
+                           CREDITSTATUS    Frequency     Percent     Frequency      Percent
+                           -----------------------------------------------------------------
+                           Present               80      100.00            80       100.00
+
+                                                                  Cumulative    Cumulative
+                              GENDER     Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              Present          80      100.00            80       100.00
+
+                                                                  Cumulative    Cumulative
+                              OWNCAR     Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              Present          80      100.00            80       100.00
+
+                                                                    Cumulative    Cumulative
+                            OWNPROPERTY    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            Present              80      100.00            80       100.00
+
+                                                                     Cumulative    Cumulative
+                           CHILDRENCOUNT    Frequency     Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           Present                80      100.00            80       100.00
+
+                                                                    Cumulative    Cumulative
+                            INCOMETOTAL    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            Present              80      100.00            80       100.00
+
+                                                                   Cumulative    Cumulative
+                            INCOMETYPE    Frequency     Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                            Present             80      100.00            80       100.00
+
+                                                                     Cumulative    Cumulative
+                          EDUCATIONLEVEL    Frequency     Percent     Frequency      Percent
+                          -------------------------------------------------------------------
+                          Present                 80      100.00            80       100.00
+
+                                                                     Cumulative    Cumulative
+                           MARITALSTATUS    Frequency     Percent     Frequency      Percent
+                           ------------------------------------------------------------------
+                           Present                80      100.00            80       100.00
+
+                                                                    Cumulative    Cumulative
+                            HOUSINGTYPE    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            Present              80      100.00            80       100.00
+
+                                                                  Cumulative    Cumulative
+                              MOBILE     Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              Present          80      100.00            80       100.00
+
+                                                                  Cumulative    Cumulative
+                              EMAIL      Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              Present          80      100.00            80       100.00
+
+                                                                   Cumulative    Cumulative
+                            OCCUPATION    Frequency     Percent     Frequency      Percent
+                            ---------------------------------------------------------------
+                            Missing             28       35.00            28        35.00
+                            Present             52       65.00            80       100.00
+
+                                                                  Cumulative    Cumulative
+                              FAMSIZE    Frequency     Percent     Frequency      Percent
+                              ------------------------------------------------------------
+                              Present          80      100.00            80       100.00
+                                                   The Jenner System                16:00 Sunday, December 6, 2026     3
+
+                                                  The MEANS Procedure
+
+                 Variable          N    N Miss            Minimum            Maximum               Mean
+                 --------------------------------------------------------------------------------------
+                 ID               80         0    5009180.0000000    5149801.0000000    5075307.0750000
+                 CHILDRENCOUNT    80         0          0.0000000          3.0000000          0.3250000
+                 INCOMETOTAL      80         0      76500.0000000     810000.0000000     190350.0000000
+                 MOBILE           80         0          1.0000000          1.0000000          1.0000000
+                 EMAIL            80         0          0.0000000          1.0000000          0.0750000
+                 FAMSIZE          80         0          1.0000000          5.0000000          2.0250000
+                 --------------------------------------------------------------------------------------
+

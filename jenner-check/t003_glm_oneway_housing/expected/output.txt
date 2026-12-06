@@ -1,0 +1,78 @@
+                                                  First One-Way ANOVA               16:00 Sunday, December 6, 2026     1
+
+                                                   The GLM Procedure
+                                                Class Level Information                                                 
+
+Class          Levels  Values                                                                                           
+-----------  --------  -------------------------------------------------------------------------------------------------
+HOUSINGTYPE         6  Co-op apartment House / apartment Municipal apartment Office apartment Rented apartment With     
+                       parents                                                                                          
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                   The GLM Procedure
+                                            Dependent Variable: INCOMETOTAL                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   5    191535743336  38307148667      3.72    0.0047
+                       Error                  74    762781956664  10307864279                    
+                       Corrected Total        79    954317700000                                 
+
+                                    R-Square  Coeff Var  Root MSE  INCOMETOTAL Mean
+                                    --------  ---------  --------  ----------------
+                                    0.200704   53.33735  101527.7          190350.0
+
+                          Source             DF     Type I SS  Mean Square   F Value    Pr > F
+                          -----------  --------  ------------  -----------  --------  --------
+                          HOUSINGTYPE         5  191535743336  38307148667      3.72    0.0047
+
+                          Source             DF   Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  ------------  -----------  --------  --------
+                          HOUSINGTYPE         5  191535743336  38307148667      3.72    0.0047
+
+                                             Means for Effect: HOUSINGTYPE              
+
+                               Level                        Mean       Std Dev         N
+                               -------------------  ------------  ------------  --------
+                               Co-op apartment      188357.14286   63396.71014         7
+                               House / apartment    175170.73171   94491.37591        41
+                               Municipal apartment  217687.50000   87189.83292         8
+                               Office apartment     338142.85714  221102.67492         7
+                               Rented apartment     146812.50000   46075.97569         8
+                               With parents         160500.00000   50160.36782         9
+
+                                       Levene's Test for Homogeneity of Variance
+
+                                       Statistic    Pr > F
+                                       ---------  --------
+                                          2.0582    0.0803
+
+                                              Least Squares Means            
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                                        INCOMETOTAL    LSMEAN
+                                   HOUSINGTYPE               LSMEAN    Number
+                                   -------------------  -----------  --------
+                                   Co-op apartment      188357.1429         1
+                                   House / apartment    175170.7317         2
+                                   Municipal apartment  217687.5000         3
+                                   Office apartment     338142.8571         4
+                                   Rented apartment     146812.5000         5
+                                   With parents         160500.0000         6
+
+                                       Least Squares Means for effect HOUSINGTYPE             
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)                
+                                                                    
+                                            Dependent Variable: INCOMETOTAL                   
+
+                          i/j              1         2         3         4         5         6
+                          --------  --------  --------  --------  --------  --------  --------
+                          1                     0.9996    0.9934    0.0757    0.9683    0.9941
+                          2           0.9996              0.8865    0.0026    0.9786    0.9987
+                          3           0.9934    0.8865              0.2103    0.7292    0.8545
+                          4           0.0757    0.0026    0.2103              0.0064    0.0108
+                          5           0.9683    0.9786    0.7292    0.0064              0.9998
+                          6           0.9941    0.9987    0.8545    0.0108    0.9998          
+

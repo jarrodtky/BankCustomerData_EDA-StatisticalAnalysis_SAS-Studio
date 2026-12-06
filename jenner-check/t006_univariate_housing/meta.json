@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_univariate_housing",
+  "source_file": "BankCustomerData_EDA-StatisticalAnalysis_SAS-Studio.sas",
+  "source_blob_sha": "3d79631e0123c97af7a1b92c05732b9fe4c6c958",
+  "source_commit": "5ff9df053afba0bf62c558f52680529656840f22",
+  "notes": "PROC UNIVARIATE normality check by HOUSINGTYPE with histogram, QQ plot and inset; data is an 80-row sample of the CSV"
+}

@@ -1,0 +1,60 @@
+1          /* sample of 80 rows drawn from BankCustomerData_Dataset.csv, standing in for the PROC IMPORT of the full file */
+2          libname ASINCW20 '.';
+NOTE: Library ASINCW20 assigned path=..
+3          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+4          data ASINCW20.ASINDT20;
+5            infile datalines dsd dlm=',' truncover;
+6            length ID 8 CREDITSTATUS $1 GENDER $1 OWNCAR $1 OWNPROPERTY $1 CHILDRENCOUNT 8 INCOMETOTAL 8 INCOMETYPE $20 EDUCATIONLEVEL $29 MARITALSTATUS $20 HOUSINGTYPE $19 MOBILE 8 EMAIL 8 OCCUPATION $21 FAMSIZE 8;
+7            input ID CREDITSTATUS GENDER OWNCAR OWNPROPERTY CHILDRENCOUNT INCOMETOTAL INCOMETYPE EDUCATIONLEVEL MARITALSTATUS HOUSINGTYPE MOBILE EMAIL OCCUPATION FAMSIZE;
+8            datalines;
+89         ;
+90         run;
+NOTE: DATA ASINCW20.ASINDT20
+
+NOTE: Processing inline DATALINES (80 lines)
+
+NOTE: The data set ASINCW20.ASINDT20 has 80 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+91
+92         %let library = ASINCW20;
+93         %let filename = ASINDT20;
+94
+95         PROC CONTENTS DATA = &library..&filename;
+96         RUN;
+NOTE: PROC CONTENTS data=ASINCW20.ASINDT20
+
+97
+98
+99         PROC FORMAT;
+100        	VALUE $missing_char
+101        		' ' = 'Missing'
+102        		other = 'Present';
+103
+104        	VALUE missing_num
+105        		. = 'Missing'
+106        		other = 'Present';
+107        RUN;
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $missing_char defined (2 ranges).
+NOTE: FORMAT missing_num defined (2 ranges).
+108
+109
+110        TITLE 'Listing of Present and Missing Data for Each Variable';
+111        PROC FREQ DATA = &library..&filename;
+112        	TABLES _all_ / missing;
+113        	FORMAT _character_ $missing_char. _numeric_ missing_num.;
+114        RUN;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+115        TITLE;
+116
+117
+118        options nolabel;
+119        PROC MEANS DATA = &library..&filename N NMISS MIN MAX MEAN;
+120        RUN;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.

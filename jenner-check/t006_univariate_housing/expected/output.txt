@@ -1,0 +1,430 @@
+                               First Nonparametric One-way ANOVA Distribution Examination                              1
+                                                                                    16:00 Sunday, December 6, 2026
+
+                        HOUSINGTYPE=Co-op apartment
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  INCOMETOTAL
+
+                                                        Moments
+
+                            N                           7    Sum Weights                  7
+                            Mean               188357.143    Sum Observations       1318500
+                            Std Deviation      63396.7101    Variance            4019142857
+                            Skewness           0.59075834    Kurtosis             -0.821204
+                            Uncorrected SS     2.72464E11    Corrected SS        2.41149E10
+                            Coeff Variation    33.6577149    Std Error Mean      23961.7041
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     188357.1     Std Deviation              63397
+                                 Median   180000.0     Variance                4.0191E9
+                                 Mode     135000.0     Range                     171000
+                                                       Interquartile Range        94500
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.860757    Pr > |t|    0.0002
+                                    Sign           M       3.5    Pr >= |M|   0.0156
+                                    Signed Rank    S        14    Pr >= |S|   0.0156
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.906947    Pr < W       0.3751
+                              Kolmogorov-Smirnov    D     0.228576    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.053164    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.345069    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      292500
+                                                99%           292500
+                                                95%           292500
+                                                90%           292500
+                                                75% Q3        229500
+                                                50% Median    180000
+                                                25% Q1        135000
+                                                10%           121500
+                                                5%            121500
+                                                1%            121500
+                                                0% Min        121500
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                           121500         6    135000         5
+                                           135000         5    180000         1
+                                           135000         4    225000         7
+                                           180000         1    229500         3
+                                           225000         7    292500         2
+
+
+                        HOUSINGTYPE=House / apartment
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  INCOMETOTAL
+
+                                                        Moments
+
+                            N                          41    Sum Weights                 41
+                            Mean               175170.732    Sum Observations       7182000
+                            Std Deviation      94491.3759    Variance            8928620122
+                            Skewness           2.09746387    Kurtosis            6.06353117
+                            Uncorrected SS     1.61522E12    Corrected SS        3.57145E11
+                            Coeff Variation    53.9424452    Std Error Mean      14757.0736
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     175170.7     Std Deviation              94491
+                                 Median   157500.0     Variance                8.9286E9
+                                 Mode     157500.0     Range                     486000
+                                                       Interquartile Range        90000
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  11.87029    Pr > |t|    <.0001
+                                    Sign           M      20.5    Pr >= |M|   <.0001
+                                    Signed Rank    S     430.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.804776    Pr < W       <.0001
+                              Kolmogorov-Smirnov    D     0.208320    Pr > D      <0.0100
+                              Cramer-von Mises      W-Sq  0.348618    Pr > W-Sq   <0.0050
+                              Anderson-Darling      A-Sq  2.050114    Pr > A-Sq   <0.0050
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      562500
+                                                99%           562500
+                                                95%           337500
+                                                90%           270000
+                                                75% Q3        202500
+                                                50% Median    157500
+                                                25% Q1        112500
+                                                10%            90000
+                                                5%             90000
+                                                1%             76500
+                                                0% Min         76500
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                            76500         3    270000        26
+                                            90000        41    315000        11
+                                            90000        34    337500         1
+                                            90000        32    360000        39
+                                            90000        27    562500        37
+
+
+                        HOUSINGTYPE=Municipal apartment
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  INCOMETOTAL
+
+                                                        Moments
+
+                            N                           8    Sum Weights                  8
+                            Mean                 217687.5    Sum Observations       1741500
+                            Std Deviation      87189.8329    Variance            7602066964
+                            Skewness           0.59936682    Kurtosis            1.28574676
+                            Uncorrected SS     4.32317E11    Corrected SS        5.32145E10
+                            Coeff Variation    40.0527513    Std Error Mean      30826.2611
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     217687.5     Std Deviation              87190
+                                 Median   225000.0     Variance                7.6021E9
+                                 Mode     225000.0     Range                     292500
+                                                       Interquartile Range        85500
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.061755    Pr > |t|    0.0002
+                                    Sign           M         4    Pr >= |M|   0.0078
+                                    Signed Rank    S        18    Pr >= |S|   0.0078
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.948925    Pr < W       0.7004
+                              Kolmogorov-Smirnov    D     0.216580    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.053454    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.303950    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      382500
+                                                99%           382500
+                                                95%           382500
+                                                90%           382500
+                                                75% Q3        247500
+                                                50% Median    225000
+                                                25% Q1        162000
+                                                10%            90000
+                                                5%             90000
+                                                1%             90000
+                                                0% Min         90000
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                            90000         7    225000         1
+                                           144000         5    225000         2
+                                           180000         3    225000         6
+                                           225000         6    270000         8
+                                           225000         2    382500         4
+
+
+                        HOUSINGTYPE=Office apartment
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  INCOMETOTAL
+
+                                                        Moments
+
+                            N                           7    Sum Weights                  7
+                            Mean               338142.857    Sum Observations       2367000
+                            Std Deviation      221102.675    Variance            4.88864E10
+                            Skewness           2.04956739    Kurtosis            4.59258655
+                            Uncorrected SS     1.09370E12    Corrected SS        2.93318E11
+                            Coeff Variation    65.3873563    Std Error Mean       83568.956
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     338142.9     Std Deviation             221103
+                                 Median   270000.0     Variance               4.8886E10
+                                 Mode           .      Range                     643500
+                                                       Interquartile Range       202500
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  4.046274    Pr > |t|    0.0068
+                                    Sign           M       3.5    Pr >= |M|   0.0156
+                                    Signed Rank    S        14    Pr >= |S|   0.0156
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.761113    Pr < W       0.0166
+                              Kolmogorov-Smirnov    D     0.277642    Pr > D       0.0987
+                              Cramer-von Mises      W-Sq  0.128958    Pr > W-Sq    0.0362
+                              Anderson-Darling      A-Sq  0.757898    Pr > A-Sq    0.0249
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      810000
+                                                99%           810000
+                                                95%           810000
+                                                90%           810000
+                                                75% Q3        382500
+                                                50% Median    270000
+                                                25% Q1        180000
+                                                10%           166500
+                                                5%            166500
+                                                1%            166500
+                                                0% Min        166500
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                           166500         7    243000         2
+                                           180000         5    270000         6
+                                           243000         2    315000         3
+                                           270000         6    382500         1
+                                           315000         3    810000         4
+
+
+                        HOUSINGTYPE=Rented apartment
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  INCOMETOTAL
+
+                                                        Moments
+
+                            N                           8    Sum Weights                  8
+                            Mean                 146812.5    Sum Observations       1174500
+                            Std Deviation      46075.9757    Variance            2122995536
+                            Skewness           0.81570302    Kurtosis            -0.5296815
+                            Uncorrected SS     1.87292E11    Corrected SS        1.48610E10
+                            Coeff Variation    31.3842321    Std Error Mean      16290.3174
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     146812.5     Std Deviation              46076
+                                 Median   135000.0     Variance                2.1230E9
+                                 Mode     112500.0     Range                     130500
+                                                       Interquartile Range        67500
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.012255    Pr > |t|    <.0001
+                                    Sign           M         4    Pr >= |M|   0.0078
+                                    Signed Rank    S        18    Pr >= |S|   0.0078
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.910530    Pr < W       0.3578
+                              Kolmogorov-Smirnov    D     0.174257    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.058489    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  0.361565    Pr > A-Sq   >0.2500
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      225000
+                                                99%           225000
+                                                95%           225000
+                                                90%           225000
+                                                75% Q3        180000
+                                                50% Median    135000
+                                                25% Q1        112500
+                                                10%            94500
+                                                5%             94500
+                                                1%             94500
+                                                0% Min         94500
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                            94500         7    126000         6
+                                           112500         4    144000         8
+                                           112500         3    157500         2
+                                           126000         6    202500         5
+                                           144000         8    225000         1
+
+
+                        HOUSINGTYPE=With parents
+
+                                                The UNIVARIATE Procedure
+                                                 Variable:  INCOMETOTAL
+
+                                                        Moments
+
+                            N                           9    Sum Weights                  9
+                            Mean                   160500    Sum Observations       1444500
+                            Std Deviation      50160.3678    Variance            2516062500
+                            Skewness           0.58291051    Kurtosis            -1.6486779
+                            Uncorrected SS     2.51971E11    Corrected SS        2.01285E10
+                            Coeff Variation    31.2525656    Std Error Mean      16720.1226
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     160500.0     Std Deviation              50160
+                                 Median   135000.0     Variance                2.5161E9
+                                 Mode     135000.0     Range                     121500
+                                                       Interquartile Range        90000
+
+     Note: The mode displayed is the smallest of 2 modes with a count of 3.
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.599212    Pr > |t|    <.0001
+                                    Sign           M       4.5    Pr >= |M|   0.0039
+                                    Signed Rank    S      22.5    Pr >= |S|   0.0039
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.802854    Pr < W       0.0220
+                              Kolmogorov-Smirnov    D     0.261204    Pr > D       0.0763
+                              Cramer-von Mises      W-Sq  0.140625    Pr > W-Sq    0.0248
+                              Anderson-Darling      A-Sq  0.832093    Pr > A-Sq    0.0202
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max      225000
+                                                99%           225000
+                                                95%           225000
+                                                90%           225000
+                                                75% Q3        225000
+                                                50% Median    135000
+                                                25% Q1        135000
+                                                10%           103500
+                                                5%            103500
+                                                1%            103500
+                                                0% Min        103500
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                           103500         4    135000         6
+                                           112500         1    148500         8
+                                           135000         6    225000         2
+                                           135000         5    225000         7
+                                           135000         3    225000         9
+

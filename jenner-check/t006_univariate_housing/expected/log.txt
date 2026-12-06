@@ -1,0 +1,46 @@
+1          /* sample of 80 rows drawn from BankCustomerData_Dataset.csv, standing in for the PROC IMPORT of the full file */
+2          libname ASINCW20 '.';
+NOTE: Library ASINCW20 assigned path=..
+3          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+4          data ASINCW20.ASINDT20;
+5            infile datalines dsd dlm=',' truncover;
+6            length ID 8 CREDITSTATUS $1 GENDER $1 OWNCAR $1 OWNPROPERTY $1 CHILDRENCOUNT 8 INCOMETOTAL 8 INCOMETYPE $20 EDUCATIONLEVEL $29 MARITALSTATUS $20 HOUSINGTYPE $19 MOBILE 8 EMAIL 8 OCCUPATION $21 FAMSIZE 8;
+7            input ID CREDITSTATUS GENDER OWNCAR OWNPROPERTY CHILDRENCOUNT INCOMETOTAL INCOMETYPE EDUCATIONLEVEL MARITALSTATUS HOUSINGTYPE MOBILE EMAIL OCCUPATION FAMSIZE;
+8            datalines;
+89         ;
+90         run;
+NOTE: DATA ASINCW20.ASINDT20
+
+NOTE: Processing inline DATALINES (80 lines)
+
+NOTE: The data set ASINCW20.ASINDT20 has 80 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+91
+92         %let library = ASINCW20;
+93         %let filename = ASINDT20;
+94
+95         title 'First Nonparametric One-way ANOVA Distribution Examination';
+96         ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+97         proc univariate data=&library..&filename normal;
+98         	class HOUSINGTYPE;
+99         	var INCOMETOTAL;
+100        	histogram INCOMETOTAL;
+101        	qqplot INCOMETOTAL;
+102        	inset mean std skewness kurtosis normaltest probn;
+103        run;
+NOTE: PROC UNIVARIATE
+NOTE: ODS plot written: ./ods_output/univariate_qqplot_incometotal_co_op_apartment.svg
+NOTE: ODS plot written: ./ods_output/univariate_qqplot_incometotal_house___apartment.svg
+NOTE: ODS plot written: ./ods_output/univariate_qqplot_incometotal_municipal_apartment.svg
+NOTE: ODS plot written: ./ods_output/univariate_qqplot_incometotal_office_apartment.svg
+NOTE: ODS plot written: ./ods_output/univariate_qqplot_incometotal_rented_apartment.svg
+NOTE: ODS plot written: ./ods_output/univariate_qqplot_incometotal_with_parents.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_incometotal.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_incometotal1.svg
+NOTE: ODS plot written: ./ods_output/univariate_histogram_incometotal2.svg
+104        title;
+105
