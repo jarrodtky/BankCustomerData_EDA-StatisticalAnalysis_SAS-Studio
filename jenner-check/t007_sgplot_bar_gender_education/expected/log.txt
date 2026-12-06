@@ -1,0 +1,40 @@
+1          /* sample of 80 rows drawn from BankCustomerData_Dataset.csv, standing in for the PROC IMPORT of the full file */
+2          libname ASINCW20 '.';
+NOTE: Library ASINCW20 assigned path=..
+3          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+4          data ASINCW20.ASINDT20;
+5            infile datalines dsd dlm=',' truncover;
+6            length ID 8 CREDITSTATUS $1 GENDER $1 OWNCAR $1 OWNPROPERTY $1 CHILDRENCOUNT 8 INCOMETOTAL 8 INCOMETYPE $20 EDUCATIONLEVEL $29 MARITALSTATUS $20 HOUSINGTYPE $19 MOBILE 8 EMAIL 8 OCCUPATION $21 FAMSIZE 8;
+7            input ID CREDITSTATUS GENDER OWNCAR OWNPROPERTY CHILDRENCOUNT INCOMETOTAL INCOMETYPE EDUCATIONLEVEL MARITALSTATUS HOUSINGTYPE MOBILE EMAIL OCCUPATION FAMSIZE;
+8            datalines;
+89         ;
+90         run;
+NOTE: DATA ASINCW20.ASINDT20
+
+NOTE: Processing inline DATALINES (80 lines)
+
+NOTE: The data set ASINCW20.ASINDT20 has 80 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+91
+92         *Figure 2. Frequency of customer’s education level by gender.;
+93         ods graphics / reset width=6.4in height=4.8in imagemap;
+NOTE: ODS Graphics settings reset to defaults.
+NOTE: ODS Graphics image-name index reset.
+NOTE: ODS Graphics is ON (width=6.4in, height=4.8in, format=SVG).
+94
+95         proc sgplot data=ASINCW20.ASINDT20;
+96         	vbar GENDER / group=EDUCATIONLEVEL groupdisplay=cluster;
+97         	yaxis grid;
+98         run;
+NOTE: PROC SGPLOT data=ASINCW20.ASINDT20
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+99
+100
+101        ods graphics / reset;
+NOTE: ODS Graphics settings reset to defaults.
+NOTE: ODS Graphics image-name index reset.
+NOTE: ODS Graphics is ON (format=SVG).

@@ -1,0 +1,47 @@
+1          /* sample of 80 rows drawn from BankCustomerData_Dataset.csv, standing in for the PROC IMPORT of the full file */
+2          libname ASINCW20 '.';
+NOTE: Library ASINCW20 assigned path=..
+3          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+4          data ASINCW20.ASINDT20;
+5            infile datalines dsd dlm=',' truncover;
+6            length ID 8 CREDITSTATUS $1 GENDER $1 OWNCAR $1 OWNPROPERTY $1 CHILDRENCOUNT 8 INCOMETOTAL 8 INCOMETYPE $20 EDUCATIONLEVEL $29 MARITALSTATUS $20 HOUSINGTYPE $19 MOBILE 8 EMAIL 8 OCCUPATION $21 FAMSIZE 8;
+7            input ID CREDITSTATUS GENDER OWNCAR OWNPROPERTY CHILDRENCOUNT INCOMETOTAL INCOMETYPE EDUCATIONLEVEL MARITALSTATUS HOUSINGTYPE MOBILE EMAIL OCCUPATION FAMSIZE;
+8            datalines;
+89         ;
+90         run;
+NOTE: DATA ASINCW20.ASINDT20
+
+NOTE: Processing inline DATALINES (80 lines)
+
+NOTE: The data set ASINCW20.ASINDT20 has 80 observations and 15 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+91
+92         %let library = ASINCW20;
+93         %let filename = ASINDT20;
+94
+95         TITLE 'First One-Way ANOVA with Blocking and Post-Hoc Pairwise Comparisons';
+96         ods graphics on;
+NOTE: ODS Graphics is ON (format=SVG).
+97         proc glm data = &library..&filename plots (maxpoints = none) plots = (residuals diagnostics);
+98         	class CREDITSTATUS HOUSINGTYPE;
+99         	model INCOMETOTAL = CREDITSTATUS HOUSINGTYPE;
+100        	lsmeans HOUSINGTYPE / adjust=tukey pdiff alpha=.05;
+101        	lsmeans HOUSINGTYPE / pdiff = control ('Rented apartment'); *Dunnett;
+102        	lsmeans HOUSINGTYPE / adjust = t;
+103        run;
+104        ods graphics off;
+105        title;
+106
+NOTE: PROC GLM data=ASINCW20.ASINDT20
+
+NOTE: PROC GLM ODS Graphics generated.
+NOTE: PROC GLM statement used.
+NOTE: ODS Graphics is OFF.
+NOTE: ODS plot written: ./ods_output/glm_intplot.svg
+NOTE: ODS plot written: ./ods_output/glm_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/glm_controlplot_HOUSINGTYPE.svg
+NOTE: ODS plot written: ./ods_output/glm_lsmeans_HOUSINGTYPE.svg
+NOTE: ODS plot written: ./ods_output/glm_lsmeans_diffplot_HOUSINGTYPE.svg

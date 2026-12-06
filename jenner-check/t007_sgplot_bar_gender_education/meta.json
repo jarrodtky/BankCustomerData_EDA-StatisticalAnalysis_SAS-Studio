@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_sgplot_bar_gender_education",
+  "source_file": "BankCustomerData_EDA-StatisticalAnalysis_SAS-Studio.sas",
+  "source_blob_sha": "3d79631e0123c97af7a1b92c05732b9fe4c6c958",
+  "source_commit": "5ff9df053afba0bf62c558f52680529656840f22",
+  "notes": "Figure 2 PROC SGPLOT clustered VBAR of GENDER by EDUCATIONLEVEL; data is an 80-row sample of the CSV"
+}

@@ -1,0 +1,47 @@
+                                 First Nonparametric One-way ANOVA Kruskal-Wallis Test                                 1
+                                                                                    16:00 Sunday, December 6, 2026
+
+                                 Wilcoxon Scores (Rank Sums) for Variable INCOMETOTAL                     
+                                          Classified by Variable HOUSINGTYPE                              
+
+             HOUSINGTYPE                 N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+             -------------------  --------  -------------  -----------------  ----------------  ----------
+             Co-op apartment             7       316.0000           283.5000           58.5373     45.1429
+             House / apartment          41      1488.0000          1660.5000          103.5491     36.2927
+             Municipal apartment         8       410.0000           324.0000           62.1489     51.2500
+             Office apartment            7       457.5000           283.5000           58.5373     65.3571
+             Rented apartment            8       248.0000           324.0000           62.1489     31.0000
+             With parents                9       320.5000           364.5000           65.4595     35.6111
+
+                                           Average scores were used for ties.
+
+                                                  Kruskal-Wallis Test   
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square        13.1668
+                                               DF                      5
+                                               Pr > Chi-Square    0.0219
+
+                        Median Scores (Number of Points Above Median) for Variable INCOMETOTAL            
+                                          Classified by Variable HOUSINGTYPE                              
+
+             HOUSINGTYPE                 N  Sum of Scores  Expected Under H0  Std Dev Under H0  Mean Score
+             -------------------  --------  -------------  -----------------  ----------------  ----------
+             Co-op apartment             7         4.0000             3.5000            1.2159      0.5714
+             House / apartment          41        17.5714            20.5000            2.1509      0.4286
+             Municipal apartment         8         6.0000             4.0000            1.2909      0.7500
+             Office apartment            7         7.0000             3.5000            1.2159      1.0000
+             Rented apartment            8         2.4286             4.0000            1.2909      0.3036
+             With parents                9         3.0000             4.5000            1.3597      0.3333
+
+                                           Average scores were used for ties.
+
+                                                Median One-Way Analysis 
+
+                                               Statistic           Value
+                                               ---------------  --------
+                                               Chi-Square        13.1924
+                                               DF                      5
+                                               Pr > Chi-Square    0.0216
+

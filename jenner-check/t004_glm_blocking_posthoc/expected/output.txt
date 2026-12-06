@@ -1,0 +1,105 @@
+                          First One-Way ANOVA with Blocking and Post-Hoc Pairwise Comparisons                          1
+                                                                                    16:00 Sunday, December 6, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information                                                 
+
+Class           Levels  Values                                                                                          
+------------  --------  ------------------------------------------------------------------------------------------------
+CREDITSTATUS         3  0 C X                                                                                           
+HOUSINGTYPE          6  Co-op apartment House / apartment Municipal apartment Office apartment Rented apartment With    
+                        parents                                                                                         
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                   The GLM Procedure
+                                            Dependent Variable: INCOMETOTAL                      
+
+                       Source                 DF  Sum of Squares  Mean Square   F Value    Pr > F
+                       ---------------  --------  --------------  -----------  --------  --------
+                       Model                   7    216800598095  30971514014      3.02    0.0076
+                       Error                  72    737517101905  10243293082                    
+                       Corrected Total        79    954317700000                                 
+
+                                    R-Square  Coeff Var  Root MSE  INCOMETOTAL Mean
+                                    --------  ---------  --------  ----------------
+                                    0.227179   53.17003  101209.2          190350.0
+
+                         Source              DF     Type I SS  Mean Square   F Value    Pr > F
+                         ------------  --------  ------------  -----------  --------  --------
+                         CREDITSTATUS         2    6615771429   3307885714      0.32    0.7251
+                         HOUSINGTYPE          5  210184826666  42036965333      4.10    0.0025
+
+                         Source              DF   Type III SS  Mean Square   F Value    Pr > F
+                         ------------  --------  ------------  -----------  --------  --------
+                         CREDITSTATUS         2   25264854759  12632427379      1.23    0.2974
+                         HOUSINGTYPE          5  210184826666  42036965333      4.10    0.0025
+
+                                              Least Squares Means            
+                                   Adjustment for Multiple Comparisons: Tukey-Kramer
+
+                                                        INCOMETOTAL    LSMEAN
+                                   HOUSINGTYPE               LSMEAN    Number
+                                   -------------------  -----------  --------
+                                   Co-op apartment      185747.4422         1
+                                   House / apartment    166793.7753         2
+                                   Municipal apartment  219970.9881         3
+                                   Office apartment     336628.9650         4
+                                   Rented apartment     131421.0927         5
+                                   With parents         150878.2834         6
+
+                                       Least Squares Means for effect HOUSINGTYPE             
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)                
+                                                                    
+                                            Dependent Variable: INCOMETOTAL                   
+
+                          i/j              1         2         3         4         5         6
+                          --------  --------  --------  --------  --------  --------  --------
+                          1                     0.9976    0.9866    0.0765    0.9124    0.9851
+                          2           0.9976              0.7651    0.0016    0.9457    0.9982
+                          3           0.9866    0.7651              0.2424    0.5348    0.7416
+                          4           0.0765    0.0016    0.2424              0.0032    0.0070
+                          5           0.9124    0.9457    0.5348    0.0032              0.9987
+                          6           0.9851    0.9982    0.7416    0.0070    0.9987          
+
+                                                  Least Squares Means                
+                                   Adjustment for Multiple Comparisons: Dunnett-Hsu  
+
+                                                                    H0:LSMean=Control
+                                                       INCOMETOTAL                   
+                                  HOUSINGTYPE               LSMEAN           Pr > |t|
+                                  -------------------  -----------  -----------------
+                                  Co-op apartment      185747.4422             0.7417
+                                  House / apartment    166793.7753             0.8163
+                                  Municipal apartment  219970.9881             0.2929
+                                  Office apartment     336628.9650             0.0011
+                                  Rented apartment     131421.0927                   
+                                  With parents         150878.2834             0.9924
+
+                                                  Least Squares Means            
+
+                                                            INCOMETOTAL    LSMEAN
+                                       HOUSINGTYPE               LSMEAN    Number
+                                       -------------------  -----------  --------
+                                       Co-op apartment      185747.4422         1
+                                       House / apartment    166793.7753         2
+                                       Municipal apartment  219970.9881         3
+                                       Office apartment     336628.9650         4
+                                       Rented apartment     131421.0927         5
+                                       With parents         150878.2834         6
+
+                                       Least Squares Means for effect HOUSINGTYPE             
+                                          Pr > |t| for H0: LSMean(i)=LSMean(j)                
+                                                                    
+                                            Dependent Variable: INCOMETOTAL                   
+
+                          i/j              1         2         3         4         5         6
+                          --------  --------  --------  --------  --------  --------  --------
+                          1                     0.6550    0.5176    0.0074    0.3148    0.5078
+                          2           0.6550              0.1863    0.0001    0.3721    0.6719
+                          3           0.5176    0.1863              0.0297    0.0930    0.1734
+                          4           0.0074    0.0001    0.0297              0.0002    0.0005
+                          5           0.3148    0.3721    0.0930    0.0002              0.6948
+                          6           0.5078    0.6719    0.1734    0.0005    0.6948          
+
